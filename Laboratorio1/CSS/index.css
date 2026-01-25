@@ -1,0 +1,212 @@
+/* =========================
+   BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #050505, #0d0d0d);
+    color: #f1f1f1;
+}
+
+/* =========================
+   TITULO
+========================= */
+.bio-titulo {
+    text-align: center;
+    font-size: 3.2rem;
+    margin: 60px 0;
+    color: #ff1e1e;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+.container-bio {
+    max-width: 1300px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* =========================
+   BIO
+========================= */
+.bio-detalles {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background: #0f0f0f;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 25px 50px rgba(255, 0, 0, 0.25);
+    margin-bottom: 80px;
+}
+
+/* FOTO PERFIL (AQUÍ SE QUEDA BIEN) */
+.foto-box {
+    width: 380px;
+    height: 260px;
+    background: #000;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 2px solid #ff1e1e;
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.35);
+}
+
+
+.foto-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+/* TEXTO BIO */
+.bio-info h2 {
+    font-size: 2.5rem;
+    color: #ff1e1e;
+    margin-bottom: 15px;
+}
+
+.bio-info p {
+    line-height: 1.9;
+    color: #ddd;
+}
+
+/* =========================
+   TARJETAS DE GUSTOS
+========================= */
+.gusto-card {
+    display: flex;
+    align-items: flex-start; /* CLAVE */
+    gap: 30px;
+    background: linear-gradient(145deg, #0b0b0b, #111);
+    border: 1px solid red;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.gusto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.35);
+}
+
+/* =========================
+   CONTENEDOR DE IMAGEN
+   (AQUÍ ESTÁ LA CLAVE)
+========================= */
+.gusto-img {
+    width: 280px;     /* MUCHO MÁS ANCHA */
+    height: 180px;    /* FORMATO VIDEO */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    overflow: hidden;
+    background: transparent;
+    flex-shrink: 0;   /* IMPORTANTÍSIMO */
+}
+
+
+
+/* =========================
+   IMAGEN (SIN ZOOM NI RECORTE)
+========================= */
+.gusto-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* FOTO COMPLETA */
+    background: transparent;
+}
+
+
+
+/* =========================
+   TEXTO DE LOS GUSTOS
+========================= */
+.gusto-texto h3 {
+    color: red;
+    margin-bottom: 8px;
+}
+
+.gusto-texto p {
+    color: #ddd;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+/* =========================
+   PERFIL
+========================= */
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: linear-gradient(145deg, #0b0b0b, #111);
+    border: 1px solid red;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.25);
+    margin-bottom: 40px;
+}
+
+.perfil-img {
+    width: 120px;
+    height: 160px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.perfil-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* FOTO COMPLETA */
+    background: transparent;
+}
+
+.perfil-info h1 {
+    color: red;
+    margin-bottom: 5px;
+}
+
+.perfil-info span {
+    font-size: 14px;
+    color: #aaa;
+}
+
+.perfil-info p {
+    margin-top: 10px;
+    color: #ddd;
+    line-height: 1.5;
+}
+
+.navegacion-flechas {
+    margin: 90px 0 40px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.nav-link {
+    padding: 14px 36px;
+    font-size: 1.15rem;
+    color: #ff1e1e;
+    border: 2px solid #ff1e1e;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.nav-link:hover {
+    background: #ff1e1e;
+    color: #000;
+    box-shadow: 0 0 30px rgba(255, 30, 30, 0.8);
+}
