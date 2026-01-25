@@ -1,0 +1,154 @@
+/* =========================
+   BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #050505, #0d0d0d);
+    color: #f1f1f1;
+}
+
+/* =========================
+   TÍTULO
+========================= */
+.bio-titulo {
+    text-align: center;
+    font-size: 3.2rem;
+    margin: 60px 0;
+    color: #ff1e1e;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   CONTENEDOR GENERAL
+========================= */
+.container-bio {
+    max-width: 1300px;
+    margin: auto;
+    padding: 30px;
+    display: flex;
+    gap: 40px;
+}
+
+/* =========================
+   ASIDE (INFO PERSONAL)
+========================= */
+.bio-detalles {
+    width: 360px;
+    background: linear-gradient(145deg, #0b0b0b, #111);
+    padding: 30px;
+    border-radius: 25px;
+    border: 1px solid red;
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.25);
+}
+
+.bio-detalles h2 {
+    color: #ff1e1e;
+    margin-bottom: 5px;
+}
+
+.bio-detalles p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   GRID DE DETALLES
+========================= */
+.detalles-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detalle {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.detalle-icono {
+    font-size: 1.4rem;
+}
+
+.detalle-info strong {
+    color: #ff1e1e;
+    font-size: 0.95rem;
+}
+
+.detalle-info div {
+    font-size: 0.9rem;
+    color: #ddd;
+    margin-top: 3px;
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+.bio-contenido {
+    flex: 1;
+    background: linear-gradient(145deg, #0b0b0b, #111);
+    padding: 40px;
+    border-radius: 25px;
+    border: 1px solid red;
+    box-shadow: 0 0 40px rgba(255, 0, 0, 0.25);
+}
+
+.bio-contenido h2 {
+    color: #ff1e1e;
+    margin-bottom: 10px;
+}
+
+.bio-contenido p {
+    color: #ddd;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   NAVEGACIÓN
+========================= */
+.navegacion-flechas {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.nav-link {
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    color: #ff1e1e;
+    border: 2px solid #ff1e1e;
+    border-radius: 50px;
+    text-decoration: none;
+    background: linear-gradient(145deg, #0b0b0b, #111);
+    transition: all 0.4s ease;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
+
+.nav-link:hover {
+    background: #ff1e1e;
+    color: #000;
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px rgba(255, 30, 30, 0.8);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    .container-bio {
+        flex-direction: column;
+    }
+
+    .bio-detalles {
+        width: 100%;
+    }
+}
